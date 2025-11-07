@@ -1,0 +1,45 @@
+# ----- .NET / Razor Pages -----
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# ASP.NET temporary files
+App_Data/
+App_Start/
+*.cache
+*.log
+
+# Razor specific
+*.cshtml.cs.rsp
+*.cshtml.g.cs
+*.cshtml.g.vb
+*.cshtml.g.*
+
+# Publish output
+publish/
+out/
+
+# Paket/Restore
+packages/
+*.nupkg
+
+# IDE
+*.swp
+*.tmp
+*.tmpfile
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+
